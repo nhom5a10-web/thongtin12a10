@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Trang thông tin lớp học</title>
+</head>
+
+<body>
+
+    <h1 align="center">TRANG THÔNG TIN LỚP 12A10</h1>
+    <p align="center">Chào mừng các bạn đến với trang web của lớp!</p>
+
+    <hr>
+
+<h2>ĐĂNG NHẬP HỆ THỐNG</h2>
+
+<form onsubmit="return dangNhap()">
+    Tên đăng nhập:
+    <input type="text" id="username" required>
+    <br><br>
+
+    Mật khẩu:
+    <input type="password" id="password" required>
+    <br><br>
+
+    <input type="submit" value="Đăng nhập">
+</form>
+
+<p id="ketqua"></p>
+
+<div id="noidung" hidden>
+<hr>
+
+    <h2>2. Thời khóa biểu</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Thứ</th>
+            <th>Tiết 1</th>
+            <th>Tiết 2</th>
+            <th>Tiết 3</th>
+            <th>Tiết 4</th>
+        </tr>
+
+        <tr>
+            <td>Thứ 2</td>
+            <td>Toán</td>
+            <td>Văn</td>
+            <td>Anh</td>
+            <td>Sử</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 3</td>
+            <td>Tin</td>
+            <td>Toán</td>
+            <td>Văn</td>
+            <td>Địa</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 4</td>
+            <td>Anh</td>
+            <td>Hóa</td>
+            <td>Toán</td>
+            <td>Văn</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 5</td>
+            <td>Sử</td>
+            <td>Tin</td>
+            <td>Anh</td>
+            <td>Toán</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 6</td>
+            <td>Văn</td>
+            <td>Toán</td>
+            <td>GDCD</td>
+            <td>Anh</td>
+        </tr>
+    </table>
+
+    <h3>Lịch trực nhật và kiểm tra 15 phút</h3>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Thứ</th>
+            <th>Trực nhật</th>
+            <th>Kiểm tra 15 phút</th>
+        </tr>
+
+        <tr>
+            <td>Thứ 2</td>
+            <td>Tổ 1</td>
+            <td>Toán</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 3</td>
+            <td>Tổ 2</td>
+            <td>Tiếng Anh</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 4</td>
+            <td>Tổ 3</td>
+            <td>Ngữ văn</td>
+        </tr>
+
+        <tr>
+            <td>Thứ 5</td>
+            <td>Tổ 4</td>
+            <td>Không có</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>3. Danh sách công việc trong tuần</h2>
+
+    <h3>Các công việc cần hoàn thành</h3>
+
+    <ol>
+        <li>Nộp quỹ lớp.</li>
+        <li>Đăng ký tham gia các kỳ thi.</li>
+        <li>Hoàn thành bài tập được giao.</li>
+        <li>Chuẩn bị bài trước khi đến lớp.</li>
+    </ol>
+
+    <h3>Nội quy lớp học</h3>
+
+    <ul>
+        <li>Đi học đúng giờ.</li>
+        <li>Giữ gìn vệ sinh lớp học.</li>
+        <li>Không nói chuyện riêng trong giờ học.</li>
+        <li>Đoàn kết và giúp đỡ bạn bè.</li>
+    </ul>
+
+    <h3>Phân công ban cán sự</h3>
+
+    <ul>
+        <li>Lớp trưởng: Quản lý hoạt động của lớp.</li>
+        <li>Lớp phó học tập: Theo dõi việc học tập.</li>
+        <li>Lớp phó lao động: Phụ trách vệ sinh.</li>
+        <li>Tổ trưởng: Quản lý các thành viên trong tổ.</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Kho tài liệu học tập</h2>
+
+    <ul>
+        <li>
+            <a href="https://drive.google.com/">
+                Tài liệu học tập trên Google Drive
+            </a>
+        </li>
+
+        <li>
+            <a href="https://docs.google.com/">
+                Link nộp bài tập trực tuyến
+            </a>
+        </li>
+
+        <li>
+            <a href="https://classroom.google.com/">
+                Nhóm học tập của lớp
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h2>5. Tư liệu lớp học</h2>
+
+    <h3>Sơ đồ chỗ ngồi</h3>
+
+    <img src="so-do-cho-ngoi.jpg"
+         alt="Sơ đồ chỗ ngồi lớp học"
+         width="400">
+
+    <h3>Bài nghe tiếng Anh</h3>
+
+    <audio controls>
+        <source src="bai-nghe.mp3" type="audio/mpeg">
+    </audio>
+
+    <h3>Video hoạt động của lớp</h3>
+
+    <video width="400" controls>
+        <source src="video-lop.mp4" type="video/mp4">
+    </video>
+
+    <hr>
+
+    <h2>6. Thông báo và biểu mẫu trực tuyến</h2>
+
+    <p>Biểu mẫu điểm danh và khảo sát ý kiến lớp:</p>
+
+    <iframe
+        src="https://docs.google.com/forms/d/e/ID_BIEU_MAU/viewform?embedded=true"
+        width="600"
+        height="350">
+    </iframe>
+
+    <hr>
+
+    <p align="center">
+        Website thông tin lớp 12A - Năm học 2026 - 2027
+    </p>
+</div>
+
+<script>
+function dangNhap() {
+    var ten = document.getElementById("username").value;
+    var matkhau = document.getElementById("password").value;
+
+    if (ten == "c2nh_a10" && matkhau == "123456") {
+
+        document.getElementById("ketqua").innerHTML =
+        "Đăng nhập thành công! Chào mừng bạn.";
+
+        // Hiện nội dung website
+        document.getElementById("noidung").hidden = false;
+
+    } else {
+        document.getElementById("ketqua").innerHTML =
+        "Tên đăng nhập hoặc mật khẩu không đúng!";
+    }
+
+    return false;
+}
+</script>
+</body>
+</html>
+
